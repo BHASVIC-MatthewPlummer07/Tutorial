@@ -1,0 +1,24 @@
+import greenfoot.*;  // (World, Actor, GreenfootImage, Greenfoot and MouseInfo)
+
+/**
+ * Write a description of class Teleporter here.
+ * 
+ * @author (your name) 
+ * @version (a version number or a date)
+ */
+public class Teleporter extends Actor
+{
+    /**
+     * Act - do whatever the Teleporter wants to do. This method is called whenever
+     * the 'Act' or 'Run' button gets pressed in the environment.
+     */
+    
+    public Teleporter()
+    {
+        getImage().scale(getImage().getWidth() / 2, getImage().getHeight() / 2);
+    }
+    public void act()
+    {
+        
+    }
+}
