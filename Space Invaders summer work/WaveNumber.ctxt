@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=WaveNumber
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ WaveNumber\ here.\r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=WaveNumber()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ increaseWave()
+comment4.params=
+comment4.target=int\ getWaves()
+numComments=5
